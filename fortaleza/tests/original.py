@@ -4,12 +4,17 @@ Free Pascal builds ``FORT1.PAS`` and ``FORT2.PAS`` with their rules, words and
 texts as they were (``CASTLES``, ``LEXIC``, ``VOCABL``, ``EQSTRING``,
 ``STRCOLL``).  Only the machine is replaced, by the units in ``pascal/``:
 screen, keyboard, sound, menu and command line.
+
+To play it: ``python -m fortaleza.tests.original 1`` (or 2).
 """
 
 from __future__ import annotations
 
 import shutil
 import subprocess
+import sys
+import tempfile
+import textwrap
 from pathlib import Path
 
 from fortaleza.tests.source import SOURCE
@@ -66,3 +71,37 @@ def play(folder: Path, part: int, commands: list[str]) -> list[str]:
 def plain(text: str) -> str:
     """Return *text* without the breaks of its lines, which each screen puts."""
     return " ".join(text.split())
+
+
+def main() -> None:
+    """Play the part that the command line says, the first if none."""
+    part = sys.argv[1] if len(sys.argv) > 1 else "1"
+    if part not in ("1", "2"):
+        sys.exit("Diga 1 o 2, la parte que quiere jugar.")
+    if COMPILER is None:
+        sys.exit("Hace falta Free Pascal: dnf install fpc, o apt install fpc.")
+    with tempfile.TemporaryDirectory() as folder:
+        build(Path(folder))
+        game = subprocess.Popen(
+            [Path(folder) / f"FORT{part}"], cwd=folder,
+            stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+        )
+        width = shutil.get_terminal_size().columns - 1
+        for line in game.stdout:
+            text = line.decode("cp437").rstrip("\r\n")
+            if text != ASKED:
+                print("\n".join(textwrap.wrap(text, width)))
+                continue
+            try:
+                order = input("► ")
+            except (EOFError, KeyboardInterrupt):
+                break
+            game.stdin.write(order.encode("cp437", "replace") + b"\n")
+            game.stdin.flush()
+        game.stdin.close()
+        game.stdout.close()
+        game.wait()
+
+
+if __name__ == "__main__":
+    main()

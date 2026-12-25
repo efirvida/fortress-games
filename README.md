@@ -41,6 +41,7 @@ fortaleza/
 
 `uv run pytest -n auto` runs every test; `uv run pytest fortaleza/tests`, those of a game.
 Those of La Fortaleza compile the program of 1995 to compare with it, if `fpc` (Free Pascal) is installed.
+To play that program, without its screen nor sound: `uv run python -m fortaleza.tests.original 1` (or `2`).
 What follows a game's name is its own: engine and interface know nothing of it.
 
 To paint the pictures of La Fortaleza again:
