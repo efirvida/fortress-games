@@ -36,7 +36,7 @@ wheels = [
 [[package]]
 name = "fortress-engine"
 version = "1.0.0"
-source = { git = "https://github.com/efirvida/fortress-engine.git?rev=main#fddbcaece4b93b724d7c24b4260182517446e131" }
+source = { git = "https://github.com/efirvida/fortress-engine.git?rev=main#e8951868bd2e58b1da4c182292b05c1052e0148a" }
 dependencies = [
     { name = "pydantic" },
     { name = "pyyaml" },
@@ -78,7 +78,7 @@ dev = [
 [[package]]
 name = "fortress-tui"
 version = "0.2.0"
-source = { git = "https://github.com/efirvida/fortress-tui.git?branch=master#b4d3451a835827e9f7859ee489a82201efbffc97" }
+source = { git = "https://github.com/efirvida/fortress-tui.git?branch=master#a244f6a73e930a5013ab2f04aec749d4dac5575a" }
 dependencies = [
     { name = "fortress-engine" },
     { name = "pillow" },
