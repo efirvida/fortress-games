@@ -1,6 +1,6 @@
 """The whole of Zork I, from the mailbox to the barrow, in both games."""
 
-from tests.zork.walkthrough import Game, finish, original, ours
+from zork.tests.walkthrough import Game, finish, original, ours
 
 BARROW = 'Inside the Barrow\nAs you enter the barrow, the door closes inexorably behind you.'
 

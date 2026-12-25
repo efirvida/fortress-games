@@ -1,16 +1,21 @@
-"""The YAML of worlds/zork is what scripts/zork writes: it is not edited."""
+"""The YAML of zork is what zork/scripts writes: it is not edited."""
 
 import subprocess
 import sys
 
-from tests.zork.test_white_house import WORLD
+from zork.tests.test_white_house import WORLD
 
-BUILD = WORLD.parents[1] / "scripts" / "zork" / "build.py"
+BUILD = WORLD / "scripts" / "build.py"
+
+
+#: What shares the folder with the world and is not generated.
+APART = {"docs", "scripts", "tests", "tui"}
 
 
 def files(folder):
     return {str(f.relative_to(folder)): f.read_text(encoding="utf-8")
-            for f in sorted(folder.rglob("*")) if f.is_file()}
+            for f in sorted(folder.rglob("*"))
+            if f.is_file() and f.relative_to(folder).parts[0] not in APART}
 
 
 def test_the_world_is_what_its_generator_writes(tmp_path):

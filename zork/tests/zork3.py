@@ -2,7 +2,7 @@
 
 What is left to chance is not compared: the lines in ``CHANCE``, and how many
 times an order has to be repeated (``~order:what is read at last``).
-``python -m tests.zork.zork3 [scene ...]`` shows where the two games differ;
+``python -m zork.tests.zork3 [scene ...]`` shows where the two games differ;
 with no name, the whole walk.
 """
 
@@ -12,8 +12,8 @@ import re
 import sys
 
 from fortress_engine.engine.session import build_session
-from tests.zork.test_white_house import WORLD, lines
-from tests.zork.zmachine import Zork
+from zork.tests.test_white_house import WORLD, lines
+from zork.tests.zmachine import Zork
 
 EPISODE = "episode-03"
 HERE = 16  # the global that holds the room

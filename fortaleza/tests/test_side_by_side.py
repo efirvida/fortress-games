@@ -1,6 +1,6 @@
 """Our Fortaleza and the 1995 game, given the same commands, say the same.
 
-The referee is :mod:`tests.original.game`, a port of the Pascal rules that
+The referee is :mod:`fortaleza.tests.game`, a port of the Pascal rules that
 shares no code with the engine.
 """
 
@@ -10,10 +10,10 @@ import pytest
 
 from fortress_engine.engine.session import build_session
 from fortress_engine.engine.state import WorldState
-from tests.original.game import Original
-from tests.original.source import SOURCE
+from fortaleza.tests.game import Original
+from fortaleza.tests.source import SOURCE
 
-WORLD = SOURCE.parents[1] / "worlds" / "fortaleza"
+WORLD = SOURCE.parents[1]
 PARTS = (1, 2)
 WALKS = 24  # random walks per part
 STEPS = 50

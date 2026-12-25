@@ -5,11 +5,11 @@ from collections import Counter
 import pytest
 
 from fortress_engine.entities.loader import EntityLoader
-from tests.original.source import (
+from fortaleza.tests.source import (
     LWEIGHT, OPEN_DOOR, SOURCE, endings, load, screen,
 )
 
-WORLD = SOURCE.parents[1] / "worlds" / "fortaleza"
+WORLD = SOURCE.parents[1]
 PARTS = (1, 2)
 ORPHAN_TALISMAN = "nada"  # FORT1: the wasteland tunnel nobody can cross
 

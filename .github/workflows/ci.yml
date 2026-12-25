@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    name: Tests of ${{ matrix.game }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        game: [fortaleza, zork]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      # The engine and the interface as they are now, not as when locked.
+      - run: uv sync --upgrade
+      - run: uv run --no-sync fortress-engine validate ${{ matrix.game }}
+      - run: uv run --no-sync pytest -n auto -q ${{ matrix.game }}/tests

@@ -1,7 +1,7 @@
 # Fortaleza — Diferencias con el juego original
 
-El mundo `worlds/fortaleza/` se generó desde `FORT1.PAS` y `FORT2.PAS`.
-`tests/original/test_fidelity.py` lee esos fuentes y comprueba pieza a pieza que
+El mundo `fortaleza/` se generó desde `FORT1.PAS` y `FORT2.PAS`.
+`fortaleza/tests/test_fidelity.py` lee esos fuentes y comprueba pieza a pieza que
 habitaciones, textos, pesos, pasajes, contraseñas, talismanes, criaturas, armas,
 cosas ocultas, pantallas y metas coinciden. Aquí solo está lo que **no** es igual.
 
@@ -28,8 +28,8 @@ pulmones mueren con la Espada, el estómago con el Látigo y el corazón con la 
 
 ## Cómo se comprueba
 
-`tests/original/game.py` es una traducción de las reglas de `CASTLES.PAS`,
-`EQSTRING.PAS` y `VOCABL.PAS`. `tests/original/test_side_by_side.py` da a esas reglas
+`fortaleza/tests/game.py` es una traducción de las reglas de `CASTLES.PAS`,
+`EQSTRING.PAS` y `VOCABL.PAS`. `fortaleza/tests/test_side_by_side.py` da a esas reglas
 y a nuestro motor los mismos comandos y exige las mismas palabras: las dos
 soluciones completas, mirando, listando y midiendo el avance a cada paso, y paseos
 al azar por las dos partes.

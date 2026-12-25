@@ -12,7 +12,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-SOURCE = Path(__file__).resolve().parents[2] / "docs" / "original-source"
+SOURCE = Path(__file__).resolve().parents[1] / "docs" / "original-source"
 
 LWEIGHT = 40  # CASTLES.PAS: what the player can carry
 OPEN_DOOR = "\0\0\0"

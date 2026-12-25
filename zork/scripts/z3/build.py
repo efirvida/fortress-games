@@ -1,6 +1,6 @@
-"""Write episode 3 of worlds/zork: data from ZIL, rules by hand.
+"""Write episode 3 of zork: data from ZIL, rules by hand.
 
-Run it through scripts/zork/build.py, after z2.  The tools and the rules any
+Run it through zork/scripts/build.py, after z2.  The tools and the rules any
 Zork has are in ../common.py; each zone is a file of this folder, read in
 order: shadow, cliff, lake, museum, puzzle, mirror, master, death, words.
 
@@ -11,8 +11,8 @@ import shutil
 import sys
 from pathlib import Path
 
-S = Path(__file__).parent; R = S.parents[2]; ZIL = S.parent/'zil'/'z3'
-sys.path.insert(0, str(R/'scripts'))
+S = Path(__file__).parent; ZIL = S.parent/'zil'/'z3'
+sys.path.insert(0, str(S.parent))
 import import_zil as z
 T = {}; TEXTS = {}
 def texts(form):
@@ -32,7 +32,7 @@ def t(start):
     found = [x for x in found if x.strip() == start] or found
     if len(found) != 1: raise SystemExit(f'{len(found)} texts start with {start!r}')
     return found[0].strip()
-W = Path(sys.argv[1]) if len(sys.argv) > 1 else R/'worlds'/'zork'
+W = Path(sys.argv[1]) if len(sys.argv) > 1 else S.parents[1]
 E = 'episode-03'
 if (W/E).exists(): shutil.rmtree(W/E)
 exec((S.parent/'common.py').read_text())

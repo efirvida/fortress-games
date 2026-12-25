@@ -6,7 +6,7 @@ import pytest
 
 from fortress_engine.engine.session import build_session
 
-WORLD = Path(__file__).resolve().parents[2] / "worlds" / "fortaleza"
+WORLD = Path(__file__).resolve().parents[1]
 
 
 class Game:

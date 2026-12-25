@@ -4,7 +4,7 @@ Both games are ruled by chance, each with its own, so they are compared where
 chance happens to agree.  Our luck changes whenever the world rolls more or
 less often; then the pairs of seeds have to be found again::
 
-    python -m tests.zork.games [name ...]
+    python -m zork.tests.games [name ...]
 """
 
 import copy
@@ -13,9 +13,9 @@ import sys
 from multiprocessing import Pool
 
 from fortress_engine.engine.session import build_session
-from tests.zork.find_fights import OVER, TO_THE_TROLL
-from tests.zork.test_white_house import WORLD, lines
-from tests.zork.zmachine import Zork
+from zork.tests.find_fights import OVER, TO_THE_TROLL
+from zork.tests.test_white_house import WORLD, lines
+from zork.tests.zmachine import Zork
 
 DEAD = "****  You have died  ****"
 WEAKEN = "(the thief is weakened)"  # not a command: done to both games

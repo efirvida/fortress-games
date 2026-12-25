@@ -1,0 +1,23 @@
+[project]
+name = "fortress-games"
+version = "1.0.0"
+description = "Games for fortress-engine, each in its own folder"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["fortress-tui"]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "pytest-xdist>=3.6"]
+art = ["numpy>=1.26", "pillow>=10.0"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+fortress-tui = { git = "https://github.com/efirvida/fortress-tui.git", branch = "master" }
+
+[tool.pytest.ini_options]
+testpaths = ["fortaleza/tests", "zork/tests"]
+pythonpath = ["."]
+# Both games have a folder called tests.
+addopts = "--import-mode=importlib"

@@ -1,6 +1,6 @@
 # Guía Completa (Walkthrough) — Fortaleza Partes I y II
 
-> **Análisis histórico, con errores conocidos.** Las secuencias verificadas, que los tests juegan de principio a fin, son `worlds/fortaleza/walkthrough-1.txt` y `walkthrough-2.txt`.
+> **Análisis histórico, con errores conocidos.** Las secuencias verificadas, que los tests juegan de principio a fin, son `fortaleza/walkthrough-1.txt` y `walkthrough-2.txt`.
 
 Secuencia exacta de comandos para ganar cada parte del juego.
 Los comandos están en español, coincidiendo con el parser del juego.

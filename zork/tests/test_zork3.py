@@ -2,8 +2,8 @@
 
 import pytest
 
-from tests.zork.zork2 import Ours as Two
-from tests.zork.zork3 import SCENES, WALK, WALKED, same_game
+from zork.tests.zork2 import Ours as Two
+from zork.tests.zork3 import SCENES, WALK, WALKED, same_game
 
 
 def test_the_whole_adventure():

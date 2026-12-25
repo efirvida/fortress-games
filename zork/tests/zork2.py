@@ -2,7 +2,7 @@
 
 The Wizard is kept away, in the memory of the original and in the state of
 ours: what he does is left to chance.  So are the lines in ``CHANCE``, which
-are not compared.  ``python -m tests.zork.zork2 [scene ...]`` shows where the
+are not compared.  ``python -m zork.tests.zork2 [scene ...]`` shows where the
 two games differ; with no name, the whole walk.
 """
 
@@ -11,8 +11,8 @@ import re
 import sys
 
 from fortress_engine.engine.session import build_session
-from tests.zork.test_white_house import WORLD, lines
-from tests.zork.zmachine import Zork
+from zork.tests.test_white_house import WORLD, lines
+from zork.tests.zmachine import Zork
 
 EPISODE = "episode-02"
 NEVER = 10**6

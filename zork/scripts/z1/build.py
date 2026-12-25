@@ -1,6 +1,6 @@
-"""Write worlds/zork, episode 1: data from ZIL, rules by hand.
+"""Write zork, episode 1: data from ZIL, rules by hand.
 
-    python scripts/zork/z1/build.py [folder]
+    python zork/scripts/z1/build.py [folder]
 
 The places, things and texts come from the published source; the rules, which
 the source keeps in routines, are written here and in the other files of this
@@ -10,12 +10,13 @@ changes at random, ``save`` ends a file.
 """
 import sys, shutil, yaml
 from pathlib import Path
-S=Path(__file__).parent; R=S.parents[2]; ZIL=S.parent/'zil'/'z1'
-sys.path.insert(0,str(R/'scripts')); import import_zil as z
+S=Path(__file__).parent; ZIL=S.parent/'zil'/'z1'
+sys.path.insert(0,str(S.parent)); import import_zil as z
 T=z.things((ZIL/'1dungeon.zil').read_text(encoding='latin-1'))
-W=Path(sys.argv[1]) if len(sys.argv)>1 else R/'worlds'/'zork'
-if W.exists(): shutil.rmtree(W)
-W.mkdir(parents=True); shutil.copy(R/'tests/zork/original/LICENSE',W/'LICENSE')
+W=Path(sys.argv[1]) if len(sys.argv)>1 else S.parents[1]
+# The folder has more than the world (tests, these scripts): only that is written anew.
+for old in ('episode-01','episode-02','episode-03','episodes','shared'): shutil.rmtree(W/old,ignore_errors=True)
+W.mkdir(parents=True,exist_ok=True); shutil.copy(S.parents[1]/'tests/original/LICENSE',W/'LICENSE')
 E='episode-01'
 class L(str): pass
 yaml.SafeDumper.add_representer(L,lambda d,v:d.represent_scalar('tag:yaml.org,2002:str',v,style='|'))

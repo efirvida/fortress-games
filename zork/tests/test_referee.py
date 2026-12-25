@@ -2,7 +2,7 @@
 
 import pytest
 
-from tests.zork.zmachine import Zork
+from zork.tests.zmachine import Zork
 
 
 @pytest.mark.parametrize("number, title, first, release", [

@@ -9,8 +9,8 @@ from collections import Counter
 import pytest
 
 from fortress_engine.engine.session import build_session
-from tests.zork.find_fights import TO_THE_TROLL
-from tests.zork.test_white_house import SONG, WORLD, assert_same_game, lines
+from zork.tests.find_fights import TO_THE_TROLL
+from zork.tests.test_white_house import SONG, WORLD, assert_same_game, lines
 
 
 BLOWS = {
@@ -33,7 +33,7 @@ BLOWS = {
 }
 
 
-# (our seed, seed of the original, blows): python -m tests.zork.find_fights
+# (our seed, seed of the original, blows): python -m zork.tests.find_fights
 @pytest.mark.parametrize("ours, theirs, blows", [
     (589, 2, 2), (434, 5, 2), (25, 9, 2), (33, 11, 1), (245, 18, 2),
     (20, 24, 2), (433, 26, 3), (35, 27, 1), (79, 28, 2), (347, 31, 2),

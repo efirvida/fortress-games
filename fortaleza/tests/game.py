@@ -1,14 +1,14 @@
 """The original game, playable: a port of ``CASTLES.PAS`` and its helpers.
 
 It is the referee our world is compared with, so it follows the Pascal line by
-line, oddities included.  The rooms come from :mod:`tests.original.source`.
+line, oddities included.  The rooms come from :mod:`fortaleza.tests.source`.
 Left out: colours, sounds, screens and the recorder of commands (``EJECUTAR``
 and ``SALVAR``).
 """
 
 from __future__ import annotations
 
-from tests.original.source import LWEIGHT, OPEN_DOOR, Thing, endings, load
+from fortaleza.tests.source import LWEIGHT, OPEN_DOOR, Thing, endings, load
 
 LIVING = {"Troll", "Guard", "Daugther"}
 

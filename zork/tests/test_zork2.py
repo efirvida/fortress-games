@@ -5,8 +5,8 @@ import re
 
 import pytest
 
-from tests.zork.test_white_house import lines
-from tests.zork.zork2 import SCENES, WALK, Ours, Theirs, same_game
+from zork.tests.test_white_house import lines
+from zork.tests.zork2 import SCENES, WALK, Ours, Theirs, same_game
 
 
 def test_the_whole_adventure():

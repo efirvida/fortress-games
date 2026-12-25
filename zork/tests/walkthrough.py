@@ -1,7 +1,7 @@
 """The whole of Zork I, for our world and for the original.
 
 Only the troll and the thief are fought as the fight goes; everything else is
-the same orders for both.  ``python -m tests.zork.walkthrough [ours|theirs]
+the same orders for both.  ``python -m zork.tests.walkthrough [ours|theirs]
 [seed]`` shows a game.
 """
 
@@ -9,8 +9,8 @@ import re
 import sys
 
 from fortress_engine.engine.session import build_session
-from tests.zork.test_white_house import WORLD
-from tests.zork.zmachine import Zork
+from zork.tests.test_white_house import WORLD
+from zork.tests.zmachine import Zork
 
 # Going in with the egg, down to the troll.
 BEGINNING = """

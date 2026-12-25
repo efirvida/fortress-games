@@ -9,9 +9,9 @@ import re
 import pytest
 
 from fortress_engine.engine.session import build_session
-from tests.zork.find_fights import OVER, TO_THE_TROLL
-from tests.zork.test_white_house import SONG, WORLD, assert_same_game, lines
-from tests.zork.zmachine import Zork
+from zork.tests.find_fights import OVER, TO_THE_TROLL
+from zork.tests.test_white_house import SONG, WORLD, assert_same_game, lines
+from zork.tests.zmachine import Zork
 
 TO_THE_BONES = "w,s,e,u,"
 TO_THE_CYCLOPS = "w,s,e,u,sw,e,s,se,"

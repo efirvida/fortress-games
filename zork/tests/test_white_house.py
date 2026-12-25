@@ -6,9 +6,9 @@ import pytest
 
 from fortress_engine.engine.session import build_session
 from fortress_engine.entities.loader import EntityLoader
-from tests.zork.zmachine import Zork
+from zork.tests.zmachine import Zork
 
-WORLD = Path(__file__).parents[2] / "worlds" / "zork"
+WORLD = Path(__file__).parents[1]
 
 SCRIPT = """
 look,open mailbox,look,take leaflet,read leaflet,i,drop leaflet,look,

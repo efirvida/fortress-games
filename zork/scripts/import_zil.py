@@ -2,7 +2,7 @@
 
 Usage: python scripts/import_zil.py <dungeon.zil> [NAME ...]
 
-An aid to write ``worlds/zork``: it copies what the original declares (names,
+An aid to write ``zork``: it copies what the original declares (names,
 exits, flags, texts) so nobody types it by hand.  What its routines do is not
 read: those rules are written in the world.  The engine never uses this.
 """

@@ -1,0 +1,148 @@
+# La Fortaleza (1995).  Los rótulos y las notas de los sonidos están tomados
+# de sus fuentes, PRESENT1.PAS, PRESENT2.PAS, SOUNDS.PAS, FORT1.PAS y
+# FORT2.PAS: (c) 1992-2013 Miguel Cepero, GPLv3 o posterior.
+colors:
+  primary: "#aa0000"
+  accent: "#ffff55"
+  foreground: "#c8c8c8"
+  background: "#0a0a0a"
+  panel: "#1a0a0a"
+styles:
+  command: "bold #ffff55"
+  place: "bold #ffffff"
+  list: "bold #ff5f5f"
+  thing: "bold #ffffff"
+  way: "bold #ffaf5f"
+  system_message: "#9a9a9a"
+  error_output: "bright_red"
+  game_over: "bold red"
+labels:
+  carried: Pertenencias
+# Al entrar no se decía ni dónde se estaba: los paneles esperan a que se mire.
+reveal: told
+item: "  • "
+spaced: true
+# La carta tenía su propia pantalla; la partida empezaba con el saludo.
+# Allí se movía con las flechas; aquí se escribe como el teletipo de la partida.
+introduction: true
+# TELETYPE.PAS escribía letra a letra, sin más pausa que la de la máquina
+# (`SetSpeed( 0 )`); la velocidad de aquí es de la interfaz.
+typed: true
+# Como en 1995: TELETYPE.PAS escribía en negro sobre papel gris ($70), con las
+# órdenes en blanco ($7F), y EGATTY.PAS dibujaba la hoja rasgada con una fuente
+# propia que no se conserva (FortFnt.Def): los bordes de aquí la imitan.
+original:
+  colors:
+    {primary: "#000000", accent: "#ffffff", foreground: "#000000",
+     background: "#aaaaaa", panel: "#aaaaaa", dark: false}
+  styles: {command: "bold #ffffff", system_message: ""}
+  bar: false
+  paper: true
+  columns: 80
+  prompt: "►"
+# Las imágenes no son del juego original: las pinta `art/fortaleza.py`, y solo
+# salen en el modo enriquecido.
+pictures:
+  episode-01:
+    alcoba_de_la_bruja: pictures/alcoba_de_la_bruja.webp
+    alcoba_de_la_doncella: pictures/alcoba_de_la_doncella.webp
+    almacenes: pictures/almacenes.webp
+    biblioteca: pictures/biblioteca.webp
+    boca_de_la_bestia: pictures/boca_de_la_bestia.webp
+    calabozos:
+      - {file: pictures/calabozos.webp, seen: esqueleto}
+      - {file: pictures/calabozos_vacia.webp}
+    celda_pequena: pictures/celda_pequena.webp
+    centro_de_los_pulmones:
+      - {file: pictures/centro_de_los_pulmones.webp, seen: centro_pulmones}
+      - {file: pictures/centro_de_los_pulmones_vacia.webp}
+    centro_del_cerebro:
+      - {file: pictures/centro_del_cerebro.webp, seen: centro_cerebro}
+      - {file: pictures/centro_del_cerebro_vacia.webp}
+    centro_del_corazon:
+      - {file: pictures/centro_del_corazon.webp, seen: centro_corazon}
+      - {file: pictures/centro_del_corazon_vacia.webp}
+    centro_del_estomago:
+      - {file: pictures/centro_del_estomago.webp, seen: centro_estomago}
+      - {file: pictures/centro_del_estomago_vacia.webp}
+    cuarto_de_espejos: pictures/cuarto_de_espejos.webp
+    cuarto_del_guerrero: pictures/cuarto_del_guerrero.webp
+    el_exterior_de_la_fortaleza: pictures/el_exterior_de_la_fortaleza.webp
+    interior_de_la_bestia: pictures/interior_de_la_bestia.webp
+    jardin: pictures/jardin.webp
+    jardin_falso: pictures/jardin.webp
+    laberinto_1: pictures/laberinto.webp
+    laberinto_10: pictures/laberinto.webp
+    laberinto_11: pictures/laberinto.webp
+    laberinto_12: pictures/laberinto.webp
+    laberinto_13: pictures/laberinto.webp
+    laberinto_14: pictures/laberinto.webp
+    laberinto_15: pictures/laberinto.webp
+    laberinto_16: pictures/laberinto.webp
+    laberinto_17: pictures/laberinto.webp
+    laberinto_18: pictures/laberinto.webp
+    laberinto_2: pictures/laberinto.webp
+    laberinto_3: pictures/laberinto.webp
+    laberinto_4: pictures/laberinto.webp
+    laberinto_5: pictures/laberinto.webp
+    laberinto_6: pictures/laberinto.webp
+    laberinto_7: pictures/laberinto.webp
+    laberinto_8: pictures/laberinto.webp
+    laberinto_9: pictures/laberinto.webp
+    laberinto_salida: pictures/laberinto.webp
+    laboratorio_de_la_bestia: pictures/laboratorio_de_la_bestia.webp
+    pasillo: pictures/pasillo.webp
+    patio_interior: pictures/patio_interior.webp
+    sala_de_armas: pictures/sala_de_armas.webp
+    sala_de_banos: pictures/sala_de_banos.webp
+    sala_de_infusiones: pictures/sala_de_infusiones.webp
+    sala_de_juegos: pictures/sala_de_juegos.webp
+    sala_de_la_arana:
+      - {file: pictures/sala_de_la_arana.webp, seen: arana}
+      - {file: pictures/sala_de_la_arana_vacia.webp}
+    sala_de_la_bailarina:
+      - {file: pictures/sala_de_la_bailarina.webp, seen: bailarina}
+      - {file: pictures/sala_de_la_bailarina_vacia.webp}
+    sala_de_lobos:
+      - {file: pictures/sala_de_lobos.webp, seen: lobo}
+      - {file: pictures/sala_de_lobos_vacia.webp}
+    sala_del_columna: pictures/sala_del_columna.webp
+    sala_del_enigma: pictures/sala_del_enigma.webp
+    sala_del_minotauro:
+      - {file: pictures/sala_del_minotauro.webp, seen: minotauro}
+      - {file: pictures/sala_del_minotauro_vacia.webp}
+    salon_de_recepciones: pictures/salon_de_recepciones.webp
+titles:
+  episode-01:
+    - {text: "Merchise Software", style: "bright_white", seconds: 1.6}
+    - {text: "presentan", style: "bright_white", seconds: 1.1}
+    - {text: "L A   F O R T A L E Z A", style: "bold bright_white", play: trueno, seconds: 1.8}
+    - {text: "L A   F O R T A L E Z A\n\nEn las entrañas de la Bestia", style: "red", play: golpe, seconds: 2}
+  episode-02:
+    - {text: "En la lucha entre tú y el mundo,\napoya al mundo.\n\nFranz Kafka", style: "bright_white", seconds: 4}
+    - {text: "Merchise Software", style: "bright_white", seconds: 1.6}
+    - {text: "presentan", style: "bright_white", seconds: 1.1}
+    - {text: "L A   F O R T A L E Z A   I I", style: "bold bright_white", play: trueno, seconds: 1.8}
+    - {text: "L A   F O R T A L E Z A   I I\n\nLa venganza de la Bestia", style: "red", play: golpe, seconds: 2}
+sounds:
+  laser:     # LaserShoot
+    - {glide: [4500, 0, -300], ms: 3, gap: 1, jitter: 0.033}
+  golpe:     # Ouch
+    - {glide: [500, 5, -5], ms: 1.5, gap: 0.5}
+    - {hz: 20, ms: 200}
+  trueno:    # Thunder
+    - {sound: laser, times: 4}
+    - {sound: golpe}
+  victoria:  # SuccessSound
+    - {glide: [10, 390, 10], ms: 2, gap: 2}
+    - {noise: [0, 500], times: 100, ms: 4, gap: 3}
+    - {wave: [1000, 50, 500], times: 200, ms: 4, gap: 2}
+    - {noise: [0, 1000], times: 300, ms: 4, gap: 3}
+    - {glide: [100, 3900, 100], ms: 2, gap: 2}
+  derrota:   # DefeatSound
+    - {glide: [400, 10, -1], ms: 3, gap: 1}
+cues:
+  # OUCH! Solo al cruzar una puerta que aún no se ha abierto.
+  - {event: error_output, where: {data.crossing: true, data.gate_code: text_closed}, play: golpe}
+  - {event: episode_completed, play: victoria}
+  - {event: game_over, where: {reason: player_death}, play: derrota}

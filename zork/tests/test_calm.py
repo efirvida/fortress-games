@@ -2,7 +2,7 @@
 
 import pytest
 
-from tests.zork.calm import WALKS, armed, orders, ours, theirs
+from zork.tests.calm import WALKS, armed, orders, ours, theirs
 
 
 @pytest.mark.parametrize("name", WALKS)

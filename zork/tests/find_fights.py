@@ -3,7 +3,7 @@
 Our luck changes whenever the world rolls more or less often, so the pairs of
 ``test_troll.py`` have to be found again then::
 
-    python -m tests.zork.find_fights
+    python -m zork.tests.find_fights
 """
 
 import copy
@@ -11,8 +11,8 @@ import re
 from multiprocessing import Pool
 
 from fortress_engine.engine.session import build_session
-from tests.zork.test_white_house import WORLD, lines
-from tests.zork.zmachine import Zork
+from zork.tests.test_white_house import WORLD, lines
+from zork.tests.zmachine import Zork
 
 TO_THE_TROLL = (
     "s,e,open window,in,w,take lamp,take sword,move rug,open trap door,d,"

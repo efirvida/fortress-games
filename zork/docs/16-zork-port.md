@@ -1,28 +1,28 @@
 # Zork I, II y III como un solo mundo
 
-**Para qué.** Comprobar que el motor no está escrito a la medida de Fortaleza. Los tres Zork son un mundo, `worlds/zork`, con tres episodios.
+**Para qué.** Comprobar que el motor no está escrito a la medida de Fortaleza. Los tres Zork son un mundo, `zork`, con tres episodios.
 
 **Estado.** Zork I está completo: se termina con los 350 puntos y responde como el original en los recorridos comparados. Un jugador aislado, que solo tenía la terminal, lo terminó con 350 puntos en 956 movimientos. Zork II está completo: se termina con los 400 puntos y, sin el Mago, responde como el original orden a orden de principio a fin. Un jugador aislado lo terminó en la terminal con 400 puntos en 775 movimientos, aunque reconoció el juego. Zork III está completo: se termina con los 7 puntos de potencial y responde como el original en la partida entera y en las escenas comparadas. Un jugador aislado lo terminó en la terminal con 7 de 7 en 530 movimientos, aunque reconoció el juego, usó lo que recordaba y buscó con un programa la solución del puzle real. Al acabar cada uno empieza el siguiente.
 
 ## Fuentes y licencia
 
-`historicalsource/zork1`, `zork2` y `zork3` publican el código en ZIL y el juego compilado, con licencia MIT (`tests/zork/original/LICENSE`). La licencia no cubre la marca ni el material comercial: el mundo se presenta como adaptación y no como producto oficial.
+`historicalsource/zork1`, `zork2` y `zork3` publican el código en ZIL y el juego compilado, con licencia MIT (`zork/tests/original/LICENSE`). La licencia no cubre la marca ni el material comercial: el mundo se presenta como adaptación y no como producto oficial.
 
 ## El árbitro
 
-`tests/zork/zmachine.py` ejecuta los `.z3` publicados, sin cambiarlos. Con él se comparan las respuestas orden a orden. El azar lleva semilla. Vive en `tests/`: el motor no puede usarlo.
+`zork/tests/zmachine.py` ejecuta los `.z3` publicados, sin cambiarlos. Con él se comparan las respuestas orden a orden. El azar lleva semilla. Vive en `tests/`: el motor no puede usarlo.
 
 ## Cómo se escribe el mundo
 
-`worlds/zork` no se edita a mano: lo escribe `scripts/zork/build.py`, que llama al generador de cada juego (`z1/`, `z2/`, `z3/`). Lo que comparten los tres está en `common.py` y `talk.py`. Cada generador toma los lugares, objetos y textos del código publicado (`scripts/zork/zil/`) y añade las reglas, escritas una a una; en Zork II y III, un fichero por zona. `tests/zork/test_generated.py` comprueba que el YAML del repositorio es justo ese.
+`zork` no se edita a mano: lo escribe `zork/scripts/build.py`, que llama al generador de cada juego (`z1/`, `z2/`, `z3/`). Lo que comparten los tres está en `common.py` y `talk.py`. Cada generador toma los lugares, objetos y textos del código publicado (`zork/scripts/zil/`) y añade las reglas, escritas una a una; en Zork II y III, un fichero por zona. `zork/tests/test_generated.py` comprueba que el YAML del repositorio es justo ese.
 
 Las pruebas comparan orden a orden:
 
 - `test_walkthrough.py`: la partida entera, en los dos juegos.
 - `test_calm.py`: treinta paseos por todas las zonas, sin trol ni ladrón.
-- `test_troll.py` y `test_maze.py`: peleas y laberinto, con semillas en que los dos juegos tienen la misma suerte. Si el mundo cambia cuántas veces tira los dados hay que buscarlas otra vez (`python -m tests.zork.find_fights`, `python -m tests.zork.calm`).
-- `test_zork2.py`: la partida entera de Zork II (`WALK`), unas cincuenta escenas sueltas (`SCENES`), los doce hechizos y lo que dice el Mago. En las comparaciones el Mago está quieto en los dos juegos, porque todo lo suyo es azar. `python -m tests.zork.zork2 [escena]` enseña las diferencias.
-- `test_zork3.py`: la partida entera de Zork III y sus escenas. `python -m tests.zork.zork3 [walk|escena]` enseña las diferencias. Lo que depende del azar (`CHANCE`) no se compara: los golpes de la figura encapuchada, el terremoto, el roc y las visitas en la orilla.
+- `test_troll.py` y `test_maze.py`: peleas y laberinto, con semillas en que los dos juegos tienen la misma suerte. Si el mundo cambia cuántas veces tira los dados hay que buscarlas otra vez (`python -m zork.tests.find_fights`, `python -m zork.tests.calm`).
+- `test_zork2.py`: la partida entera de Zork II (`WALK`), unas cincuenta escenas sueltas (`SCENES`), los doce hechizos y lo que dice el Mago. En las comparaciones el Mago está quieto en los dos juegos, porque todo lo suyo es azar. `python -m zork.tests.zork2 [escena]` enseña las diferencias.
+- `test_zork3.py`: la partida entera de Zork III y sus escenas. `python -m zork.tests.zork3 [walk|escena]` enseña las diferencias. Lo que depende del azar (`CHANCE`) no se compara: los golpes de la figura encapuchada, el terremoto, el roc y las visitas en la orilla.
 
 ## En qué difiere del original
 

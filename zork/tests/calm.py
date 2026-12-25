@@ -1,7 +1,7 @@
 """Both games without the troll nor the thief: what is left hardly needs luck.
 
 The original is calmed in its memory and ours in its state, and then they are
-compared order by order.  ``python -m tests.zork.calm [name ...]`` looks for the
+compared order by order.  ``python -m zork.tests.calm [name ...]`` looks for the
 seeds of the walks where chance still has a say.
 """
 
@@ -9,8 +9,8 @@ import re
 import sys
 
 from fortress_engine.engine.session import build_session
-from tests.zork.test_white_house import SONG, WORLD, lines
-from tests.zork.zmachine import CHILD, PARENT, SIBLING, Zork
+from zork.tests.test_white_house import SONG, WORLD, lines
+from zork.tests.zmachine import CHILD, PARENT, SIBLING, Zork
 
 ARMED = (
     "s,e,open window,in,take bottle,open bottle,w,take lamp,take sword,"
