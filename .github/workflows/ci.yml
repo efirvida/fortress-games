@@ -16,6 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
+      # Compiles the original, to compare with it.
+      - if: matrix.game == 'fortaleza'
+        run: sudo apt-get update -q && sudo apt-get install -yq fp-compiler
       # The engine and the interface as they are now, not as when locked.
       - run: uv sync --upgrade
       - run: uv run --no-sync fortress-engine validate ${{ matrix.game }}

@@ -1,6 +1,9 @@
 id: episode-01
 name: En las entrañas de la Bestia
 order: 1
+# El original contaba solo 33 de sus 50 lugares, y no el primero (`NRooms` en
+# FORT1.PAS, `Castle.Percent` en CASTLES.PAS): por eso se puede pasar de 100.
+full_progress: 32
 description: |-
   Usted es un hombre común, sumergido en una vida rutinaria y mediocre. Día
   tras día espera que algo interesante aparezca en su camino. Una mañana, luego
