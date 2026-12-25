@@ -400,8 +400,10 @@ class Original:
             self.out(f"La aguja indica {thing.weight} {unit}.")
 
     def do_percent(self, words):
-        # Visits starts at zero and Start counts the first room.
-        self.out(f"Usted ha avanzado un {round(len(self.visited) / (len(self.rooms) - 1) * 100)}%")
+        # The first room counts as visited, but not in the total, and part I
+        # inserts 33 of its 50 rooms.  Turbo Pascal rounds a half up.
+        total = 32 if self.part == 1 else 54
+        self.out(f"Usted ha avanzado un {int(len(self.visited) / total * 100 + 0.5)}%")
 
     def do_quit(self, words):
         self.die()

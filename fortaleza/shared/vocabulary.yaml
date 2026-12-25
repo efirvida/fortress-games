@@ -48,7 +48,9 @@ prepositions:
   - con
   recipient:
   - a
+# Al abrir, la primera de las tres da paso a lo que se dice (`Castle.Open`).
 speech_markers:
+- con
 - diciendo
 - respondiendo
 speech_verbs: []
@@ -76,9 +78,10 @@ scopes:
 # Solo estos verbos llevan complementos: «ir puerta diciendo agua» busca una
 # puerta que se llame así, como en el original.
 speaking_verbs: [abrir]
-instrument_verbs: [abrir, matar, romper]
+instrument_verbs: [matar, romper]
 recipient_verbs: [dar]
 strip_speech: true
+loose_orders: true
 all_words:
 - todo
 system_commands:
@@ -130,4 +133,4 @@ messages:
     {TEXT}!!!
   system_message.riddle_solved: Usted ha descifrado el acertijo correctamente.
   system_message.passage_one_way: Tenga cuidado. Por aquí se puede entrar, pero no se puede salir.
-  system_message.progress: Usted ha avanzado un {percent_of_rest}%
+  system_message.progress: Usted ha avanzado un {percent}%

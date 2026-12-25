@@ -1,6 +1,8 @@
 id: episode-02
 name: La venganza de la Bestia
 order: 2
+# Como en el original, el primer lugar no entra en la cuenta (`Castle.Percent`).
+full_progress: 54
 description: |-
   Bien, esta es la primera secuela de La Fortaleza. Pudiéramos llamarla "El re-
   greso de la  Fortaleza" por ser  una segunda parte  (¿nunca fueron buenas?) y

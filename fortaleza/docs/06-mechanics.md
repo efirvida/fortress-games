@@ -79,8 +79,10 @@ El jugador se mueve a través de **uniones** (puertas, túneles, escaleras, etc.
 `Castle.Percent` (`CASTLES.PAS:1171-1177`):
 
 ```
-% = (habitaciones visitadas / total de habitaciones) × 100
+% = (habitaciones visitadas / (habitaciones insertadas − 1)) × 100
 ```
+
+En la parte I solo se insertan 33 de las 50 (`NRooms`), así que se divide entre 32 y se puede pasar del 100 %; en la II se divide entre 54.
 
 ## Sistema de Rastros (Save/Replay)
 

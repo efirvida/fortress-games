@@ -18,7 +18,8 @@ styles:
   game_over: "bold red"
 labels:
   carried: Pertenencias
-# Al entrar no se decía ni dónde se estaba: los paneles esperan a que se mire.
+# El original no contaba qué había hasta que se miraba, y los paneles tampoco;
+# dónde se está sí lo dicen, porque allí solo se sabía mirando.
 reveal: told
 # Un pasaje no se señala hasta cruzarlo: el original no avisa de los secretos.
 exits: visited
