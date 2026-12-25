@@ -49,3 +49,20 @@ To paint the pictures of La Fortaleza again:
 ```bash
 uv run --group art python fortaleza/tui/art/fortaleza.py fortaleza/tui/pictures
 ```
+
+## Credits
+
+- **Miguel Enrique Cepero** — author of *La Fortaleza* (1995).
+- **Merchise Group** — the Cuban software collective that published it and preserved
+  its source code for over two decades.
+- **Marc Blank** and **Dave Lebling** — authors of *Zork I, II and III* (Infocom,
+  1980–1982), after the mainframe *Zork* they wrote at MIT with **Tim Anderson** and
+  **Bruce Daniels**.
+- **Microsoft's Open Source Programs Office**, **Team Xbox** and **Activision** —
+  [published the source code](https://opensource.microsoft.com/blog/2025/11/20/preserving-code-that-shaped-generations-zork-i-ii-and-iii-go-open-source/)
+  of the three *Zork* under the MIT licence in November 2025.
+- **Jason Scott** (Internet Archive) — preserved that code since 2019 in the
+  repositories where it is published:
+  [zork1](https://github.com/historicalsource/zork1),
+  [zork2](https://github.com/historicalsource/zork2) and
+  [zork3](https://github.com/historicalsource/zork3).
