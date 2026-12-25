@@ -78,7 +78,7 @@ dev = [
 [[package]]
 name = "fortress-tui"
 version = "0.2.0"
-source = { git = "https://github.com/efirvida/fortress-tui.git?branch=master#a244f6a73e930a5013ab2f04aec749d4dac5575a" }
+source = { git = "https://github.com/efirvida/fortress-tui.git?branch=master#2325c29c3c66b4ef17007f6eeb86f3fae3fc6161" }
 dependencies = [
     { name = "fortress-engine" },
     { name = "pillow" },
