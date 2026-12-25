@@ -14,7 +14,7 @@ styles:
   thing: "bold #ffffff"
   way: "bold #ffaf5f"
   system_message: "#9a9a9a"
-  error_output: "bright_red"
+  error_output: "#ff8787"
   game_over: "bold red"
 labels:
   carried: Pertenencias
